@@ -1,0 +1,12 @@
+#Dependencies
+node_module/
+#Environment variables& Secretes
+.env
+#OS File
+.DS_Store
+Thumbs.db
+#Editor files
+.vscode/
+.idea/
+#Log Files
+*.log
