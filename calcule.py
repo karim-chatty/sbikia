@@ -6,6 +6,10 @@ def multiply(a, b):
 def subtract(a, b):
     return a - b
 
+def add(a, b):
+   return a + b
+
 print(divide(10, 2))
 print(multiply(10, 2))
 print(subtract(10, 2))
+print(add(10, 2))
